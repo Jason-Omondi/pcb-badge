@@ -1,0 +1,21 @@
+# KiCad per-user / temporary files
+*.lck
+~*.lck
+*.kicad_prl
+fp-info-cache
+*-backups/
+.history/
+_autosave-*
+
+# Python
+__pycache__/
+*.pyc
+
+# this PC's tool locations (see tools/paths.ps1)
+tools/local-paths.ps1
+
+# build leftovers
+firmware/*.elf
+firmware/*.o
+renders/drc_fill.rpt
+renders/dbg_*.png
